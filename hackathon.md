@@ -4,7 +4,7 @@
 - **Event:** Build Break
 - **What it does:** Exception-only AI agent firewall with risk-tiered undo windows, PR-style inline-edit approval cards, and policies learned from rejections.
 - **Live app:** https://impartial-sturgeon-220.convex.site
-- **Repo:** none
+- **Repo:** https://github.com/AbdulAbdullah/gatekeep
 - **Frontend:** Convex static hosting
 - **Convex deployment:** https://impartial-sturgeon-220.convex.cloud
 - **Components:** @convex-dev/static-hosting
@@ -13,7 +13,7 @@
 - **Auth:** none
 - **AI models:** none
 - **Started:** 2026-12-24T17:46:21Z
-- **Last updated:** 2026-12-25T07:14:42Z
+- **Last updated:** 2026-12-25T07:33:23Z
 
 ## Partner evidence
 
@@ -30,3 +30,6 @@ Built Gatekeep end-to-end (replacing the starter template) with deterministic po
 
 ### 2026-12-25
 Mounted `@convex-dev/static-hosting` at `/` with app HTTP routes scoped under `/api`, added the `npm run deploy` script, and fixed Convex `tsc` typing in `convex/gatekeep.test.ts`. Deployed the production backend to `https://impartial-sturgeon-220.convex.cloud` and uploaded the built frontend to `https://impartial-sturgeon-220.convex.site` (serving `/`, `/api/health`, and `/api/actions`). Convex features: registered component, HTTP actions (`convex/convex.config.ts`, `convex/http.ts`, `package.json`).
+
+### 2026-12-25 - 72bd5b9
+Initialized Git and pushed the Gatekeep repository to `https://github.com/AbdulAbdullah/gatekeep` (`main` branch, commit `72bd5b9`) with `hackathon.md` tracked.
